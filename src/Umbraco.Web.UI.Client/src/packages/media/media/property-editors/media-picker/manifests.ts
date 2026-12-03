@@ -1,4 +1,5 @@
 import { manifest as schemaManifest } from './Umbraco.MediaPicker.js';
+import { manifests as propertyValueDiffManifests } from './property-value-diff/manifests.js';
 import { manifests as valueSummaryManifests } from './value-summary/manifests.js';
 
 const propertyEditorUiAlias = 'Umb.PropertyEditorUi.MediaPicker';
@@ -36,6 +37,7 @@ export const manifests: Array<UmbExtensionManifest> = [
 	},
 	schemaManifest,
 	...valueSummaryManifests,
+	...propertyValueDiffManifests,
 	{
 		type: 'propertyAction',
 		kind: 'clear',
